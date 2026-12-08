@@ -4,10 +4,17 @@
     <title>Micro-SaaS Bootstrappers Hub</title>
     <link>https://microsaas-bootstrappers-hub.netlify.app/</link>
     <description>Verified community directory and updates.</description>
-    <lastBuildDate>Mon, 07 Dec 2026 06:04:29 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 07:23:27 GMT</lastBuildDate>
     <atom:link href="https://microsaas-bootstrappers-hub.netlify.app/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
-                                                                                                                                                                                                                                                                                    <item>
+                                                                                                                                                                                                                                                                                        <item>
+      <title>📅 Today's Fresh Pick: Shopify Community Forum (Forum)</title>
+      <link>https://community.shopify.com</link>
+      <guid isPermaLink="false">https://microsaas-bootstrappers-hub.netlify.app/#micro-saas-bootstrappers-hub-forum-15-2026-12-08</guid>
+      <pubDate>Tue, 08 Dec 2026 07:23:27 GMT</pubDate>
+      <description>Newly verified community added to Micro-SaaS Bootstrappers Hub: Official forum for Liquid template coding, Storefront API troubleshooting, and business scaling guidance.</description>
+    </item>
+<item>
       <title>📅 Today's Fresh Pick: Daily Deals &amp; Glitches Telegram (Telegram)</title>
       <link>https://t.me/dealnews</link>
       <guid isPermaLink="false">https://microsaas-bootstrappers-hub.netlify.app/#micro-saas-bootstrappers-hub-telegram-14-2026-12-07</guid>
@@ -173,13 +180,6 @@
       <link>https://www.reddit.com/r/emailmarketing/</link>
       <guid isPermaLink="false">https://microsaas-bootstrappers-hub.netlify.app/#microsaas-bootstrappers-hub-reddit-20260918-1-2026-11-04</guid>
       <pubDate>Wed, 04 Nov 2026 06:04:29 GMT</pubDate>
-      <description>Newly verified community added to Micro-SaaS Bootstrappers Hub: Subreddit focused on Klaviyo, ActiveCampaign, deliverability, sender reputation, cold email infrastructure, and automated drip sequences.</description>
-    </item>
-<item>
-      <title>📅 Today's Fresh Pick: r/emailmarketing Automation Guild (Reddit)</title>
-      <link>https://www.reddit.com/r/emailmarketing/</link>
-      <guid isPermaLink="false">https://microsaas-bootstrappers-hub.netlify.app/#microsaas-bootstrappers-hub-reddit-20260918-1-2026-11-03</guid>
-      <pubDate>Tue, 03 Nov 2026 06:04:24 GMT</pubDate>
       <description>Newly verified community added to Micro-SaaS Bootstrappers Hub: Subreddit focused on Klaviyo, ActiveCampaign, deliverability, sender reputation, cold email infrastructure, and automated drip sequences.</description>
     </item>
   </channel>
